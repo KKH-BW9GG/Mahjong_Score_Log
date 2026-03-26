@@ -1,0 +1,65 @@
+{
+  "app": { "name": "Mahjong Score Log" },
+  "home": {
+    "records": "Records",
+    "no_records": "No records yet",
+    "add_first": "Add your first record"
+  },
+  "new": {
+    "title": "New Record",
+    "date": "Date",
+    "location": "Location (optional)",
+    "location_placeholder": "e.g. Home, Club name",
+    "players_scores": "Players & Scores",
+    "player_placeholder": "Player name",
+    "score_placeholder": "Final score",
+    "memo": "Memo (optional)",
+    "memo_placeholder": "Comments...",
+    "settings": "Game Settings",
+    "game_type": "Type",
+    "hanchan": "Hanchan",
+    "tonpuu": "Tonpuu",
+    "starting_score": "Starting score",
+    "return_score": "Return score",
+    "uma": "Uma",
+    "uma_30_10": "30-10",
+    "uma_20_10": "20-10",
+    "uma_none": "None",
+    "save": "Save record",
+    "saving": "Saving...",
+    "rank": "{{n}}{{suffix}}"
+  },
+  "detail": {
+    "title": "Record Detail",
+    "location": "Location",
+    "memo": "Memo",
+    "rank": "{{n}}{{suffix}}",
+    "score": "Score",
+    "uma_adj": "Uma",
+    "total": "Settlement",
+    "delete": "Delete this record",
+    "delete_confirm": "Delete this record?",
+    "hanchan": "Hanchan",
+    "tonpuu": "Tonpuu"
+  },
+  "stats": {
+    "title": "Statistics",
+    "select_player": "Select a player",
+    "no_players": "No players yet",
+    "total_games": "Games",
+    "first_place": "1st place",
+    "win_rate": "Top rate",
+    "avg_rank": "Avg rank",
+    "total_profit": "Total profit",
+    "head_to_head": "Head-to-head",
+    "wins": "W",
+    "losses": "L"
+  },
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "loading": "Loading...",
+    "points": "pts",
+    "thousand_pts": "k pts"
+  }
+}

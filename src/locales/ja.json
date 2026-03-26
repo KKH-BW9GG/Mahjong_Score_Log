@@ -1,0 +1,65 @@
+{
+  "app": { "name": "麻雀スコアログ" },
+  "home": {
+    "records": "記録",
+    "no_records": "まだ記録がありません",
+    "add_first": "最初の記録を追加しましょう"
+  },
+  "new": {
+    "title": "新しい記録",
+    "date": "日付",
+    "location": "場所（任意）",
+    "location_placeholder": "例：自宅、雀荘名",
+    "players_scores": "プレイヤーと点数",
+    "player_placeholder": "プレイヤー名",
+    "score_placeholder": "最終点数",
+    "memo": "メモ（任意）",
+    "memo_placeholder": "コメント...",
+    "settings": "ゲーム設定",
+    "game_type": "種別",
+    "hanchan": "半荘",
+    "tonpuu": "東風",
+    "starting_score": "配給点",
+    "return_score": "返し点",
+    "uma": "ウマ",
+    "uma_30_10": "30-10",
+    "uma_20_10": "20-10",
+    "uma_none": "なし",
+    "save": "記録する",
+    "saving": "保存中...",
+    "rank": "{{n}}位"
+  },
+  "detail": {
+    "title": "記録詳細",
+    "location": "場所",
+    "memo": "メモ",
+    "rank": "{{n}}位",
+    "score": "点数",
+    "uma_adj": "ウマ",
+    "total": "精算",
+    "delete": "この記録を削除",
+    "delete_confirm": "この記録を削除しますか？",
+    "hanchan": "半荘",
+    "tonpuu": "東風"
+  },
+  "stats": {
+    "title": "統計",
+    "select_player": "プレイヤーを選択してください",
+    "no_players": "まだプレイヤーがいません",
+    "total_games": "対局数",
+    "first_place": "1位",
+    "win_rate": "トップ率",
+    "avg_rank": "平均順位",
+    "total_profit": "通算収支",
+    "head_to_head": "対戦成績",
+    "wins": "勝",
+    "losses": "敗"
+  },
+  "common": {
+    "back": "戻る",
+    "cancel": "キャンセル",
+    "loading": "読み込み中...",
+    "points": "点",
+    "thousand_pts": "千点"
+  }
+}

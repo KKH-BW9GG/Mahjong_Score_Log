@@ -1,0 +1,12 @@
+{
+  "name": "麻雀スコアログ",
+  "short_name": "麻雀ログ",
+  "description": "麻雀のスコアを記録・管理するアプリ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F1117",
+  "theme_color": "#0F1117",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
